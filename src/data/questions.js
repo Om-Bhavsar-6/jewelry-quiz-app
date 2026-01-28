@@ -116,7 +116,7 @@ export const questions = [
   },
   {
     id: 'budget',
-    question: 'What's your comfortable price range?',
+    question: 'What\'s your comfortable price range?',
     subtitle: 'No judgment, just guidance',
     options: [
       {
